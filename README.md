@@ -8,11 +8,11 @@ Here are some ideas to get you started:
 
 -->
 #  👨‍💻 Hi I'm JongHun
-- 🏫 **I majored in Computer Science (2018~2024)**
-
-- 🏢 **I'm working at a AWS as a DataCenter Technician (2025.12~)**
+- **I majored in Computer Science (2018~2024)**
+- **I'm worked at a ETECH SYSTEM as a StorageEngineer(2024.06~2025.12)**
+- **Now I'm working at a AWS as a DataCenter Technician (2025.12~)**
   
-- 🌱 **I’m still studying NetWork, AWS, Docker, Algorithm ( ~ )**
+- **I’m still studying NetWork, AWS, Docker, Algorithm ( ~ )**
 
 
 # 📜Certificate
@@ -25,9 +25,6 @@ Here are some ideas to get you started:
 ### Boot Camp
 
 -  🎓 **SSG I&C , Cloud Engineer Process 2th**
-
-<h1>Linkdin url</h1>
-https://www.linkedin.com/in/%EC%A2%85%ED%9B%88-jonghun-seo-%EC%84%9C-784177396/
 
 <h1>📚 STACKS</div>
 
